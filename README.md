@@ -17,6 +17,8 @@ Which games could we bring to the ATI Rage Pro through ATI 3D CIF? This is Subpi
 
 The UE1 and Glide lists overlap by 20 entries, giving 340 distinct title and platform pairs. The API review is a separate comparison. Inclusion indicates research interest. Check the project links above for tested builds and hardware requirements.
 
+Which cards support a game’s rendering API? The [Hardware Catalogue](https://github.com/SubpixelDynamics/Hardware-Catalogue) lists graphics processors, SDK versions and 86Box coverage. For example, the Matrox m3D uses PowerVR’s PCX2 chip and PowerSGL.
+
 ## Candidates worth a closer look
 
 - **Rune and Star Trek: Deep Space Nine – The Fallen** have [game-specific renderer headers](UE1.md#pc-releases). The next question is whether the interfaces match the retail games closely enough for CIFDrv to load.
